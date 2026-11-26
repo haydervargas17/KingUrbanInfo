@@ -1,8 +1,9 @@
 # Pendientes
 
 ## Fase 1 — Proyecto base y GitHub
-- [ ] Crear el proyecto Astro con TypeScript y salida estática.
-- [ ] Preparar configuración inicial de Git y conexión/publicación en GitHub.
+- [x] Crear el proyecto Astro con TypeScript y salida estática.
+- [x] Preparar la configuración local de Git.
+- [ ] Conectar y publicar en GitHub (falta la URL del repositorio y autenticación disponible en el entorno).
 
 ## Fase 2 — Estructura y contenido
 - [ ] Crear las secciones Inicio, Conócenos, Qué hacemos y Contacto.
