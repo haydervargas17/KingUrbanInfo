@@ -23,7 +23,6 @@ export const site = {
 			contactCta: 'Contacto',
 			contactCtaHref: '#contacto',
 			photoPlaceholder: '[PENDIENTE: fotografía local]',
-			photoAlt: '[PENDIENTE: descripción de la fotografía]',
 		},
 		about: {
 			index: '01',

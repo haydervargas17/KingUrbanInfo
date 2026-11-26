@@ -10,3 +10,6 @@
 - Fase 3: aplicado el sistema visual oscuro y claro, glassmorphism, Montserrat local y uso de logos por sección.
 - Fase 3: añadidas animaciones CSS, View Transitions de Astro y GSAP/ScrollTrigger local solo en portada, con respeto a movimiento reducido.
 - Fase 3: verificados en emulación móvil la navegación completa, fuentes, logos, desbordamiento horizontal y movimiento reducido.
+- Fase 4: configuradas en `public/_headers` CSP estricta, HSTS, protección MIME, política de referrer, permisos y bloqueo de marcos.
+- Fase 4: comprobadas en navegador CSP y dependencias locales sin violaciones, scripts inline, enlaces externos, `innerHTML` ni secretos.
+- Fase 4: revisados contraste, foco, navegación, texto alternativo, metadatos de SVG y tamaño de salida estática.

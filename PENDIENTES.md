@@ -24,10 +24,10 @@
 - [ ] Reemplazar el marcador por una fotografía local aprobada, sin marcas ni metadatos de ubicación.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
-- [ ] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.
-- [ ] Comprobar que las animaciones y dependencias cumplen la CSP; avisar al usuario si alguna requiere cambiarla.
-- [ ] Revisar enlaces externos, scripts, manejo de contenido, imágenes locales y ausencia de secretos.
-- [ ] Revisar accesibilidad y rendimiento.
+- [x] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.
+- [x] Comprobar que las animaciones y dependencias cumplen la CSP; avisar al usuario si alguna requiere cambiarla.
+- [x] Revisar enlaces externos, scripts, manejo de contenido, imágenes locales y ausencia de secretos.
+- [x] Revisar accesibilidad y rendimiento.
 
 ## Fase 5 — Despliegue
 - [ ] Configurar y desplegar los static assets en Cloudflare Workers.
