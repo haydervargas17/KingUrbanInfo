@@ -10,11 +10,16 @@
 - Usar Astro, TypeScript y CSS, con salida estática y JavaScript mínimo.
 - Mantener textos, enlaces y datos de contacto en `src/content/site.ts`.
 - Organizar componentes reutilizables en `src/components`.
-- Mantener los logos aportados por el usuario en `public/brand` y derivar de ellos la paleta visual.
+- Mantener los recursos de marca aportados por el usuario en `public/brand`.
 - Desplegar como static assets en Cloudflare Workers; preparar la configuración en la fase correspondiente.
 
 ## Diseño y accesibilidad
 - Diseñar primero para celular, con estética urbana oscura y glassmorphism.
+- Usar únicamente la paleta de marca: fondo `#111112`, claro `#F0EEE9`, sin colores de acento; alternar bloques oscuros y claros.
+- Alojar localmente la tipografía Montserrat en pesos 400, 600 y 800; no cargar fuentes desde servicios externos.
+- Escribir títulos en mayúsculas con espaciado entre letras.
+- Usar la frase exacta: “Más que sneakers, somos una cultura.”
+- Colocar en `public/brand` el logo principal para la portada, el isotipo de corona para favicon y contacto, y el logotipo horizontal para el pie de página.
 - Priorizar CSS nativo (`animation-timeline`) y View Transitions de Astro; el contenido debe seguir visible si el navegador no los soporta.
 - GSAP y ScrollTrigger se permiten como dependencias npm únicamente para la portada; no usar CDN.
 - Usar `backdrop-filter` con prefijo `-webkit-`; no usar refracción SVG, efectos 3D ni scroll suavizado.
