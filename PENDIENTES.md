@@ -8,7 +8,9 @@
 ## Fase 2 — Estructura y contenido
 - [ ] Crear las secciones Inicio, Conócenos, Qué hacemos y Contacto.
 - [ ] Centralizar textos, enlaces y contacto en `src/content/site.ts`, usando `[PENDIENTE]` donde falten datos.
-- [ ] Crear componentes modulares en `src/components` y preparar `public/brand` para el logo principal, el isotipo de corona, el logotipo horizontal y Montserrat local (400, 600 y 800).
+- [ ] Crear componentes modulares en `src/components`.
+- [x] Copiar los SVG de marca recibidos a `public/brand`.
+- [ ] Añadir Montserrat local (400, 600 y 800).
 - [ ] Añadir contacto por `wa.me`, redes y ubicación, manteniendo como `[PENDIENTE]` los datos no proporcionados.
 
 ## Fase 3 — Diseño glass y animaciones
