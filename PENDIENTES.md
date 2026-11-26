@@ -3,7 +3,8 @@
 ## Fase 1 — Proyecto base y GitHub
 - [x] Crear el proyecto Astro con TypeScript y salida estática.
 - [x] Preparar la configuración local de Git.
-- [ ] Conectar y publicar en GitHub (falta la URL del repositorio y autenticación disponible en el entorno).
+- [x] Configurar `origin` con `https://github.com/haydervargas17/KingUrbanInfo.git`.
+- [ ] Publicar en GitHub cuando haya autenticación válida disponible.
 
 ## Fase 2 — Estructura y contenido
 - [x] Crear las secciones Inicio, Conócenos, Qué hacemos y Contacto.
