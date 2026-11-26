@@ -67,7 +67,7 @@ import { site } from '../../content/site';
 				still.classList.add('is-hidden');
 				motion.classList.add('is-playing');
 			});
-			finishTimer = window.setTimeout(reset, 4_200);
+			finishTimer = window.setTimeout(reset, 4_000);
 		}, { once: true });
 		motion.addEventListener('error', reset, { once: true });
 		reducedMotion.addEventListener('change', (event) => {

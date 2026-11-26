@@ -3,7 +3,7 @@ export const site = {
 	phrase: 'Más que sneakers, somos una cultura.',
 	brand: {
 		heroLogo: '/brand/MONOCROMATICO_BLANCO.svg',
-		heroLogoMotion: '/brand/logo-reveal.webp',
+		heroLogoMotion: '/brand/logo-reveal-transparent.webp',
 		isotype: '/brand/ISOTIPO.svg',
 		phraseMark: '/brand/FRASE.svg',
 		footerLogo: '/brand/LOGOTIPO.svg',

@@ -20,4 +20,4 @@
 - Fase 5: configurado Wrangler y publicado el sitio estático en Cloudflare Workers; verificados HTTPS, imágenes y cabeceras de seguridad.
 - Fase 3: corregido el solapamiento de Contacto en escritorio, ampliado el logo de portada y añadido movimiento sutil a la corona.
 - Fase 3: reforzadas las transiciones de secciones e imágenes con scroll timelines y fallback local de IntersectionObserver; acelerado el banner y afinado el foco de enlaces.
-- Fase 3: integrado el revelado del logo como WebP animado local de 593 KiB, con respaldo SVG y compatibilidad con movimiento reducido.
+- Fase 3: integrado el revelado del logo como WebP animado transparente local de 726 KiB, sin fondo negro ni dependencia de mezcla CSS.

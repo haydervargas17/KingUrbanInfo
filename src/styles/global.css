@@ -257,8 +257,6 @@ a:focus-visible {
 .hero-logo-motion {
 	position: absolute;
 	inset: 0;
-	filter: grayscale(1);
-	mix-blend-mode: screen;
 }
 
 .hero-logo-motion.is-playing {
@@ -592,6 +590,10 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 
 	.hero-visual {
 		min-height: 31rem;
+	}
+
+	.hero-logo-stage {
+		width: min(112%, 44rem);
 	}
 
 	.hero-photo {
