@@ -77,6 +77,7 @@ export const site = {
 		location: {
 			value: 'Cra. 21 #5-05, Madrid, Cundinamarca, Colombia',
 			label: 'Ubicación',
+			visitLabel: 'Vis\u00edtanos',
 			directionsLabel: 'Cómo llegar',
 			directionsHref: 'https://www.google.com/maps/search/?api=1&query=Cra.%2021%20%235-05%2C%20Madrid%2C%20Cundinamarca%2C%20Colombia',
 		},
