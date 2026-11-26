@@ -22,5 +22,6 @@ const { title = site.name } = Astro.props;
 	<body>
 		<a class="skip-link" href={site.accessibility.skipHref}>{site.accessibility.skipLink}</a>
 		<slot />
+		<script src="../scripts/scroll-reveal.ts"></script>
 	</body>
 </html>

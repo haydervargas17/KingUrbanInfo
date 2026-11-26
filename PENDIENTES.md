@@ -24,6 +24,7 @@
 - [x] Probar en celular, respetar `prefers-reduced-motion` y mantener contraste suficiente.
 - [x] Optimizar y añadir las tres fotografías proporcionadas a portada, Conócenos y Qué hacemos, sin metadatos de ubicación.
 - [x] Ajustar la cuadrícula de Contacto en escritorio, ampliar el isotipo y animar la corona respetando movimiento reducido.
+- [x] Reforzar las transiciones al desplazarse, mejorar el movimiento del banner y añadir fallback para navegadores sin scroll timelines.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
 - [x] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.

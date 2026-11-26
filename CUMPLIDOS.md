@@ -19,3 +19,4 @@
 - Fase 3: optimizadas las tres fotografías a WebP sin EXIF/GPS y colocadas en portada, Conócenos y Qué hacemos.
 - Fase 5: configurado Wrangler y publicado el sitio estático en Cloudflare Workers; verificados HTTPS, imágenes y cabeceras de seguridad.
 - Fase 3: corregido el solapamiento de Contacto en escritorio, ampliado el logo de portada y añadido movimiento sutil a la corona.
+- Fase 3: reforzadas las transiciones de secciones e imágenes con scroll timelines y fallback local de IntersectionObserver; acelerado el banner y afinado el foco de enlaces.
