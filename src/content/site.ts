@@ -22,6 +22,15 @@ export const site = {
 			alt: 'Sneakers exhibidos en el local KING URBAN',
 		},
 	},
+	editorial: {
+		label: 'Galería visual de KING URBAN',
+		title: 'Sneakers, ropa y cultura',
+		photos: [
+			{ label: 'Sneakers', src: '/images/sneaker-detalle.webp', alt: 'Sneakers exhibidos en el local KING URBAN', width: 1200, height: 1600 },
+			{ label: 'El local', src: '/images/local-interior.webp', alt: 'Interior del local KING URBAN', width: 1600, height: 900 },
+			{ label: 'KING URBAN', src: '/images/local-fachada.webp', alt: 'Entrada del local KING URBAN en Madrid, Cundinamarca', width: 1600, height: 918 },
+		],
+	},
 	accessibility: {
 		navigationLabel: 'Navegación principal',
 		skipLink: 'Saltar al contenido',
@@ -66,8 +75,10 @@ export const site = {
 			],
 		},
 		location: {
-			label: 'Ubicación',
 			value: 'Cra. 21 #5-05, Madrid, Cundinamarca, Colombia',
+			label: 'Ubicación',
+			directionsLabel: 'Cómo llegar',
+			directionsHref: 'https://www.google.com/maps/search/?api=1&query=Cra.%2021%20%235-05%2C%20Madrid%2C%20Cundinamarca%2C%20Colombia',
 		},
 	},
 } as const;

@@ -25,9 +25,13 @@ const { contact } = site;
 			<dt>{contact.socials.label}</dt>
 			<dd><SocialLinks items={contact.socials.links} /></dd>
 		</div>
-		<div>
-			<dt>{contact.location.label}</dt>
-			<dd>{contact.location.value}</dd>
-		</div>
 	</dl>
+	<a class="visit-card" href={contact.location.directionsHref} target="_blank" rel="noopener noreferrer">
+		<span class="visit-mark" aria-hidden="true">↗</span>
+		<span class="visit-copy">
+			<span class="visit-label">{contact.location.label}</span>
+			<address>{contact.location.value}</address>
+		</span>
+		<span class="visit-action">{contact.location.directionsLabel}<span aria-hidden="true">↗</span></span>
+	</a>
 </section>

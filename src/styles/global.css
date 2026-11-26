@@ -317,6 +317,92 @@ a:focus-visible {
 	padding: 3.5rem 1.25rem 4rem;
 }
 
+.editorial-mosaic {
+	padding: 3.5rem 0 4rem;
+	overflow: hidden;
+	background: #f0eee9;
+	color: #111112;
+}
+
+.editorial-heading {
+	width: min(100%, 88rem);
+	margin-inline: auto;
+	padding-inline: 1.25rem;
+}
+
+.editorial-heading .section-index {
+	font-size: 0.68rem;
+	letter-spacing: 0.18em;
+}
+
+.editorial-heading h2 {
+	max-width: 16ch;
+	margin: 0 0 1.5rem;
+	font-size: clamp(2.2rem, 9vw, 4.8rem);
+	font-weight: 800;
+	letter-spacing: 0.035em;
+	line-height: 0.98;
+	text-transform: uppercase;
+}
+
+.mosaic-track {
+	display: grid;
+	grid-auto-columns: min(82%, 24rem);
+	grid-auto-flow: column;
+	gap: 0.8rem;
+	overflow-x: auto;
+	padding: 0.25rem 1.25rem 1rem;
+	overscroll-behavior-inline: contain;
+	scroll-snap-type: x mandatory;
+	scrollbar-color: rgb(17 17 18 / 44%) transparent;
+}
+
+.mosaic-card {
+	position: relative;
+	min-width: 0;
+	min-height: 24rem;
+	margin: 0;
+	overflow: hidden;
+	border-radius: 1rem;
+	background: #111112;
+	scroll-snap-align: start;
+}
+
+.mosaic-photo {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.mosaic-card:hover .mosaic-photo {
+	transform: scale(1.035);
+}
+
+.mosaic-card figcaption {
+	position: absolute;
+	inset: auto 0 0;
+	display: flex;
+	min-height: 5.5rem;
+	padding: 1.2rem;
+	align-items: end;
+	gap: 0.8rem;
+	background: linear-gradient(transparent, rgb(17 17 18 / 78%));
+	color: #f0eee9;
+	font-size: 1rem;
+	font-weight: 800;
+	letter-spacing: 0.13em;
+	text-transform: uppercase;
+}
+
+.mosaic-card figcaption span {
+	font-size: 0.66rem;
+	font-weight: 600;
+	opacity: 0.78;
+}
+
 .content-panel {
 	position: relative;
 	width: min(100%, 62rem);
@@ -424,6 +510,67 @@ a:focus-visible {
 	font-size: 1rem;
 }
 
+.visit-card {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	min-height: 6.5rem;
+	padding: 1rem;
+	align-items: center;
+	gap: 0.9rem;
+	border: 1px solid rgb(240 238 233 / 16%);
+	border-radius: 1rem;
+	background: #111112;
+	color: #f0eee9;
+	text-decoration: none;
+	transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.visit-card:hover {
+	transform: translateY(-2px);
+	background: #202022;
+}
+
+.visit-mark {
+	display: grid;
+	width: 2.8rem;
+	 aspect-ratio: 1;
+	place-items: center;
+	border: 1px solid rgb(240 238 233 / 36%);
+	border-radius: 50%;
+	font-size: 1.25rem;
+}
+
+.visit-copy {
+	display: grid;
+	gap: 0.2rem;
+}
+
+.visit-label {
+	font-size: 0.66rem;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
+.visit-copy address {
+	font-size: clamp(0.82rem, 2.5vw, 1rem);
+	font-style: normal;
+}
+
+.visit-action {
+	display: flex;
+	min-height: 2.75rem;
+	padding-inline: 0.9rem;
+	align-items: center;
+	gap: 0.7rem;
+	border: 1px solid rgb(240 238 233 / 34%);
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
 .social-links {
 	display: flex;
 	flex-wrap: wrap;
@@ -527,7 +674,8 @@ a:focus-visible {
 			animation-range: entry 0% cover 42%;
 		}
 
-		.section-photo {
+		.section-photo,
+		.mosaic-photo {
 			animation: photo-reveal auto linear both;
 			animation-timeline: view(block);
 			animation-range: entry 8% cover 38%;
@@ -613,6 +761,32 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 		padding: 6rem 3rem 7rem;
 	}
 
+	.editorial-mosaic {
+		padding: 6rem 3rem;
+	}
+
+	.editorial-heading {
+		padding-inline: 0;
+	}
+
+	.mosaic-track {
+		grid-auto-flow: initial;
+		grid-auto-columns: initial;
+		grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+		grid-template-rows: repeat(2, minmax(16rem, 1fr));
+		height: 40rem;
+		padding: 0;
+		overflow: visible;
+	}
+
+	.mosaic-card {
+		min-height: 0;
+	}
+
+	.mosaic-card:first-child {
+		grid-row: span 2;
+	}
+
 	.services-panel {
 		margin-block-start: -3rem;
 	}
@@ -653,6 +827,17 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 
 	.contact-details {
 		grid-column: 2;
+	}
+}
+
+@media (max-width: 480px) {
+	.visit-card {
+		grid-template-columns: auto minmax(0, 1fr);
+	}
+
+	.visit-action {
+		grid-column: 2;
+		justify-self: start;
 	}
 }
 

@@ -1,0 +1,19 @@
+---
+import { site } from '../../content/site';
+const { editorial } = site;
+---
+
+<section id="editorial" class="editorial-mosaic reveal-on-scroll" aria-labelledby="editorial-title">
+	<div class="editorial-heading">
+		<p class="section-index">KING URBAN / 01—03</p>
+		<h2 id="editorial-title">{editorial.title}</h2>
+	</div>
+	<div class="mosaic-track" role="region" aria-label={editorial.label} tabindex="0">
+		{editorial.photos.map((photo, index) => (
+			<figure class="mosaic-card">
+				<img class="mosaic-photo" src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" />
+				<figcaption><span>0{index + 1}</span>{photo.label}</figcaption>
+			</figure>
+		))}
+	</div>
+</section>

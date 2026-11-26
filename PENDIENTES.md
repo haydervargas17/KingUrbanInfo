@@ -26,6 +26,7 @@
 - [x] Ajustar la cuadrícula de Contacto en escritorio, ampliar el isotipo y animar la corona respetando movimiento reducido.
 - [x] Reforzar las transiciones al desplazarse, mejorar el movimiento del banner y añadir fallback para navegadores sin scroll timelines.
 - [x] Integrar el revelado como WebP animado transparente, sin depender de mezcla CSS, con SVG de respaldo y movimiento reducido.
+- [x] Crear mosaico editorial deslizable con las tres fotos locales y tarjeta de ubicación con enlace de indicaciones.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
 - [x] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.
