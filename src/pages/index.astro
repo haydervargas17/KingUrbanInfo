@@ -6,15 +6,19 @@ import HomeSection from '../components/sections/HomeSection.astro';
 import AboutSection from '../components/sections/AboutSection.astro';
 import ServicesSection from '../components/sections/ServicesSection.astro';
 import ContactSection from '../components/sections/ContactSection.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
 ---
 
 <SiteLayout>
 	<SiteHeader />
 	<main id="contenido">
 		<HomeSection />
-		<AboutSection />
-		<ServicesSection />
+		<div class="story-stack">
+			<AboutSection />
+			<ServicesSection />
+		</div>
 		<ContactSection />
 	</main>
 	<SiteFooter />
+	<WhatsAppButton />
 </SiteLayout>

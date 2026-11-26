@@ -3,6 +3,7 @@ import { site } from '../content/site';
 ---
 
 <footer class="site-footer">
+	<img class="footer-wordmark" src={site.brand.footerLogo} alt={site.name} width="180" height="120" />
 	<p>{site.phrase}</p>
-	<p>{site.name}</p>
+	<p class="footer-credit">{site.name}</p>
 </footer>

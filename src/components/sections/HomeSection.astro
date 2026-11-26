@@ -2,8 +2,48 @@
 import { site } from '../../content/site';
 ---
 
-<section id="inicio" aria-labelledby="home-title">
-	<p>{site.name}</p>
-	<h1 id="home-title">{site.phrase}</h1>
-	<a href="#contacto">{site.sections.home.contactCta}</a>
+<section id="inicio" class="hero-section" aria-labelledby="home-title" data-hero>
+	<div class="hero-copy">
+		<p class="eyebrow">{site.name}</p>
+		<h1 id="home-title">{site.phrase}</h1>
+		<a class="hero-cta" href={site.sections.home.contactCtaHref}>{site.sections.home.contactCta}<span aria-hidden="true">↗</span></a>
+	</div>
+	<div class="hero-visual">
+		<img class="hero-wordmark" src={site.brand.heroLogo} alt={site.name} width="520" height="346" fetchpriority="high" data-hero-logo />
+		<figure class="masked-photo">
+			<div class="photo-placeholder" role="img" aria-label={site.sections.home.photoAlt}></div>
+			<figcaption>{site.sections.home.photoPlaceholder}</figcaption>
+		</figure>
+	</div>
+	<div class="hero-marquee" aria-hidden="true">
+		<div class="marquee-track"><span>{site.phrase}&nbsp;&nbsp;·&nbsp;&nbsp;{site.phrase}&nbsp;&nbsp;·&nbsp;&nbsp;</span><span>{site.phrase}&nbsp;&nbsp;·&nbsp;&nbsp;{site.phrase}&nbsp;&nbsp;·&nbsp;&nbsp;</span></div>
+	</div>
 </section>
+
+<script>
+	import { gsap } from 'gsap';
+	import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+	gsap.registerPlugin(ScrollTrigger);
+
+	function initializeHeroReveal() {
+		const hero = document.querySelector<HTMLElement>('[data-hero]');
+		const logo = hero?.querySelector<HTMLElement>('[data-hero-logo]');
+		if (!hero || !logo || hero.dataset.gsapReady === 'true') return;
+		hero.dataset.gsapReady = 'true';
+
+		const media = gsap.matchMedia();
+		media.add('(prefers-reduced-motion: no-preference)', () => {
+			gsap.fromTo(logo, { opacity: 0, y: 18 }, {
+				opacity: 1,
+				y: 0,
+				duration: 0.9,
+				ease: 'power2.out',
+				scrollTrigger: { trigger: hero, start: 'top 82%', once: true },
+			});
+		});
+	}
+
+	initializeHeroReveal();
+	document.addEventListener('astro:page-load', initializeHeroReveal);
+</script>

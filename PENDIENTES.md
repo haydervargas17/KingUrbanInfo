@@ -13,14 +13,15 @@
 - [ ] Completar el enlace `wa.me`, las redes y la ubicación cuando el usuario facilite esos datos.
 
 ## Fase 3 — Diseño glass y animaciones
-- [ ] Aplicar diseño móvil primero, urbano y con glassmorphism; usar fondo `#111112`, claro `#F0EEE9`, sin acentos, y alternar bloques oscuros y claros.
-- [ ] Añadir Montserrat local (400, 600 y 800).
-- [ ] Usar Montserrat local (400, 600 y 800), títulos en mayúsculas espaciadas y la frase “Más que sneakers, somos una cultura.”
-- [ ] Ubicar el logo principal en portada, el isotipo de corona en favicon y contacto, y el logotipo horizontal en el pie de página.
-- [ ] Priorizar CSS `animation-timeline` y View Transitions de Astro con contenido visible como fallback; reservar GSAP + ScrollTrigger (npm, sin CDN) solo para la portada.
-- [ ] Implementar revelado del logo, menú de vidrio, texto gigante en movimiento, fotos con máscara, tarjetas apiladas y botón de WhatsApp; animar sobre todo `transform` y `opacity`.
-- [ ] Usar `backdrop-filter` y `-webkit-backdrop-filter`; excluir refracción SVG, 3D y scroll suavizado.
-- [ ] Probar en celular, respetar `prefers-reduced-motion` y mantener contraste suficiente.
+- [x] Aplicar diseño móvil primero, urbano y con glassmorphism; usar fondo `#111112`, claro `#F0EEE9`, sin acentos, y alternar bloques oscuros y claros.
+- [x] Añadir Montserrat local (400, 600 y 800), títulos en mayúsculas espaciadas y la frase “Más que sneakers, somos una cultura.”
+- [x] Ubicar el logo blanco en portada, el isotipo de corona en favicon y contacto, y el logotipo horizontal en el pie de página.
+- [x] Priorizar CSS `animation-timeline` y View Transitions de Astro con contenido visible como fallback; reservar GSAP + ScrollTrigger (npm, sin CDN) solo para la portada.
+- [x] Implementar revelado del logo, menú de vidrio, texto gigante en movimiento, tarjetas apiladas y botón de WhatsApp; animar sobre todo `transform` y `opacity`.
+- [x] Preparar el marco con máscara para fotografía; el contenido muestra `[PENDIENTE]` hasta contar con una foto local aprobada.
+- [x] Usar `backdrop-filter` y `-webkit-backdrop-filter`; excluir refracción SVG, 3D y scroll suavizado.
+- [x] Probar en celular, respetar `prefers-reduced-motion` y mantener contraste suficiente.
+- [ ] Reemplazar el marcador por una fotografía local aprobada, sin marcas ni metadatos de ubicación.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
 - [ ] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.

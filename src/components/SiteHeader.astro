@@ -2,10 +2,10 @@
 import { site } from '../content/site';
 ---
 
-<header class="site-header">
-	<a href="#inicio" aria-label={`${site.name}, inicio`}>{site.name}</a>
+<header class="site-header glass-panel">
+	<a class="site-name" href={site.navigation[0].href} aria-label={`${site.name}, ${site.navigation[0].label}`}>{site.name}</a>
 	<nav aria-label={site.accessibility.navigationLabel}>
-		<ul>
+		<ul class="site-nav-list">
 			{site.navigation.map((item) => (
 				<li><a href={item.href}>{item.label}</a></li>
 			))}

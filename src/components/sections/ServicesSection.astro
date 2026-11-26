@@ -3,7 +3,8 @@ import { site } from '../../content/site';
 const { services } = site.sections;
 ---
 
-<section id="que-hacemos" aria-labelledby="services-title">
+<section id="que-hacemos" class="content-panel services-panel reveal-on-scroll" aria-labelledby="services-title">
+	<p class="section-index">{services.index}</p>
 	<h2 id="services-title">{services.title}</h2>
-	<p>{services.copy}</p>
+	<p class="placeholder-copy">{services.copy}</p>
 </section>

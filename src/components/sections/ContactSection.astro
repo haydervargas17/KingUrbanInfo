@@ -3,9 +3,13 @@ import { site } from '../../content/site';
 const { contact } = site;
 ---
 
-<section id="contacto" aria-labelledby="contact-title">
-	<h2 id="contact-title">{contact.title}</h2>
-	<dl>
+	<section id="contacto" class="contact-section reveal-on-scroll" aria-labelledby="contact-title">
+	<img class="contact-mark" src={site.brand.isotype} alt="" aria-hidden="true" width="64" height="48" loading="lazy" />
+	<div class="contact-copy">
+		<p class="section-index">{contact.index}</p>
+		<h2 id="contact-title">{contact.title}</h2>
+	</div>
+	<dl class="contact-details">
 		<div>
 			<dt>{contact.whatsapp.label}</dt>
 			<dd>

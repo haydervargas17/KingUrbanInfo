@@ -1,0 +1,14 @@
+---
+import { site } from '../content/site';
+const { whatsapp } = site.contact;
+---
+
+{whatsapp.href ? (
+	<a class="whatsapp-button glass-panel" href={whatsapp.href} rel="noopener noreferrer" aria-label={`${whatsapp.label}: ${whatsapp.value}`}>
+		<span class="whatsapp-dot" aria-hidden="true"></span>{whatsapp.label}
+	</a>
+) : (
+	<a class="whatsapp-button glass-panel" href={whatsapp.fallbackHref} aria-label={`${whatsapp.label}: ${whatsapp.value}`}>
+		<span class="whatsapp-dot" aria-hidden="true"></span>{whatsapp.label}
+	</a>
+)}

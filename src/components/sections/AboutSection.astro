@@ -3,7 +3,9 @@ import { site } from '../../content/site';
 const { about } = site.sections;
 ---
 
-<section id="conocenos" aria-labelledby="about-title">
+<section id="conocenos" class="content-panel about-panel reveal-on-scroll" aria-labelledby="about-title">
+	<p class="section-index">{about.index}</p>
 	<h2 id="about-title">{about.title}</h2>
-	<p>{about.copy}</p>
+	<p class="placeholder-copy">{about.copy}</p>
+	<img class="phrase-mark" src={site.brand.phraseMark} alt="" aria-hidden="true" width="280" height="226" loading="lazy" />
 </section>
