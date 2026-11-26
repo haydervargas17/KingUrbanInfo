@@ -31,5 +31,6 @@
 - [x] Revisar accesibilidad y rendimiento.
 
 ## Fase 5 — Despliegue
-- [ ] Configurar y desplegar los static assets en Cloudflare Workers.
-- [ ] Documentar el resultado y verificar el sitio publicado.
+- [x] Configurar Wrangler para publicar `dist/` como static assets en Cloudflare Workers.
+- [x] Desplegar `king-urban-info` en `workers.dev` y verificar HTTPS, imágenes y cabeceras de seguridad.
+- [x] Documentar el comando de despliegue y la URL pública.

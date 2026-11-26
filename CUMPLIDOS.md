@@ -17,3 +17,4 @@
 - Fase 4: revisados contraste, foco, navegación, texto alternativo, metadatos de SVG y tamaño de salida estática.
 - Fase 2: incorporados los textos de Conócenos y Qué hacemos, WhatsApp, TikTok, Instagram, iconos enlazados y dirección.
 - Fase 3: optimizadas las tres fotografías a WebP sin EXIF/GPS y colocadas en portada, Conócenos y Qué hacemos.
+- Fase 5: configurado Wrangler y publicado el sitio estático en Cloudflare Workers; verificados HTTPS, imágenes y cabeceras de seguridad.
