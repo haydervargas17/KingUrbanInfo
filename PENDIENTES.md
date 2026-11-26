@@ -12,11 +12,14 @@
 
 ## Fase 3 — Diseño glass y animaciones
 - [ ] Aplicar diseño móvil primero, oscuro, urbano y con glassmorphism; tomar colores de los logos disponibles.
-- [ ] Añadir animaciones de scroll, transiciones entre imágenes y microinteracciones.
-- [ ] Respetar `prefers-reduced-motion` y mantener contraste suficiente.
+- [ ] Priorizar CSS `animation-timeline` y View Transitions de Astro con contenido visible como fallback; reservar GSAP + ScrollTrigger (npm, sin CDN) solo para la portada.
+- [ ] Implementar revelado del logo, menú de vidrio, texto gigante en movimiento, fotos con máscara, tarjetas apiladas y botón de WhatsApp; animar sobre todo `transform` y `opacity`.
+- [ ] Usar `backdrop-filter` y `-webkit-backdrop-filter`; excluir refracción SVG, 3D y scroll suavizado.
+- [ ] Probar en celular, respetar `prefers-reduced-motion` y mantener contraste suficiente.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
 - [ ] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.
+- [ ] Comprobar que las animaciones y dependencias cumplen la CSP; avisar al usuario si alguna requiere cambiarla.
 - [ ] Revisar enlaces externos, scripts, manejo de contenido, imágenes locales y ausencia de secretos.
 - [ ] Revisar accesibilidad y rendimiento.
 

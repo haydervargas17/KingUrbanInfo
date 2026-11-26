@@ -15,11 +15,16 @@
 
 ## Diseño y accesibilidad
 - Diseñar primero para celular, con estética urbana oscura y glassmorphism.
-- Respetar `prefers-reduced-motion`, contraste legible, navegación por teclado y HTML semántico.
-- Usar animaciones de scroll, transiciones de imágenes y microinteracciones con moderación y sin dependencias externas.
+- Priorizar CSS nativo (`animation-timeline`) y View Transitions de Astro; el contenido debe seguir visible si el navegador no los soporta.
+- GSAP y ScrollTrigger se permiten como dependencias npm únicamente para la portada; no usar CDN.
+- Usar `backdrop-filter` con prefijo `-webkit-`; no usar refracción SVG, efectos 3D ni scroll suavizado.
+- Diseñar estos efectos: revelado del logo, menú de vidrio, texto gigante en movimiento, fotos con máscara, tarjetas apiladas y botón de WhatsApp.
+- Animar principalmente `transform` y `opacity`.
+- Probar en celular y respetar `prefers-reduced-motion`, contraste legible, navegación por teclado y HTML semántico.
 
 ## Seguridad y rendimiento
 - Configurar cabeceras mediante `public/_headers`: CSP estricta, HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy` y `frame-ancestors 'none'`.
+- Si una técnica o dependencia de animación entra en conflicto con la CSP estricta, avisar al usuario antes de relajar la política.
 - No usar scripts de terceros, `innerHTML` ni guardar secretos en el repositorio.
 - Los enlaces externos deben incluir `rel="noopener noreferrer"`.
 - Usar imágenes locales optimizadas y sin metadatos de ubicación.
