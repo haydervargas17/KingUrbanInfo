@@ -25,6 +25,7 @@
 - [x] Optimizar y añadir las tres fotografías proporcionadas a portada, Conócenos y Qué hacemos, sin metadatos de ubicación.
 - [x] Ajustar la cuadrícula de Contacto en escritorio, ampliar el isotipo y animar la corona respetando movimiento reducido.
 - [x] Reforzar las transiciones al desplazarse, mejorar el movimiento del banner y añadir fallback para navegadores sin scroll timelines.
+- [x] Convertir el revelado inicial del logo a WebP animado local, con SVG de respaldo y respeto a movimiento reducido.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
 - [x] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.

@@ -229,12 +229,40 @@ a:focus-visible {
 	justify-items: center;
 }
 
-.hero-wordmark {
+.hero-logo-stage {
 	position: relative;
 	z-index: 1;
 	width: min(94%, 36rem);
-	filter: brightness(0) invert(1) drop-shadow(0 0.75rem 1.5rem rgb(240 238 233 / 12%));
 	view-transition-name: king-urban-wordmark;
+}
+
+.hero-wordmark,
+.hero-logo-motion {
+	display: block;
+	width: 100%;
+	height: auto;
+	transition: opacity 180ms ease;
+}
+
+.hero-wordmark {
+	position: relative;
+	filter: brightness(0) invert(1) drop-shadow(0 0.75rem 1.5rem rgb(240 238 233 / 12%));
+}
+
+.hero-wordmark.is-hidden,
+.hero-logo-motion {
+	opacity: 0;
+}
+
+.hero-logo-motion {
+	position: absolute;
+	inset: 0;
+	filter: grayscale(1);
+	mix-blend-mode: screen;
+}
+
+.hero-logo-motion.is-playing {
+	opacity: 1;
 }
 
 .masked-photo {

@@ -9,7 +9,10 @@ import { site } from '../../content/site';
 		<a class="hero-cta" href={site.sections.home.contactCtaHref}>{site.sections.home.contactCta}<span aria-hidden="true">↗</span></a>
 	</div>
 	<div class="hero-visual">
-		<img class="hero-wordmark" src={site.brand.heroLogo} alt="" aria-hidden="true" width="520" height="346" fetchpriority="high" data-hero-logo />
+		<div class="hero-logo-stage" data-hero-logo>
+			<img class="hero-wordmark" src={site.brand.heroLogo} alt="" aria-hidden="true" width="520" height="346" fetchpriority="high" />
+			<img class="hero-logo-motion" data-logo-motion data-src={site.brand.heroLogoMotion} alt="" aria-hidden="true" width="520" height="346" />
+		</div>
 		<figure class="masked-photo">
 			<img class="hero-photo" src={site.media.storefront.src} alt={site.media.storefront.alt} width="1600" height="918" fetchpriority="high" />
 		</figure>
@@ -30,6 +33,7 @@ import { site } from '../../content/site';
 		const logo = hero?.querySelector<HTMLElement>('[data-hero-logo]');
 		if (!hero || !logo || hero.dataset.gsapReady === 'true') return;
 		hero.dataset.gsapReady = 'true';
+		initializeLogoAnimation(logo);
 
 		const media = gsap.matchMedia();
 		media.add('(prefers-reduced-motion: no-preference)', () => {
@@ -41,6 +45,38 @@ import { site } from '../../content/site';
 				scrollTrigger: { trigger: hero, start: 'top 82%', once: true },
 			});
 		});
+	}
+
+	function initializeLogoAnimation(stage: HTMLElement) {
+		const motion = stage.querySelector<HTMLImageElement>('[data-logo-motion]');
+		const still = stage.querySelector<HTMLImageElement>('.hero-wordmark');
+		if (!motion || !still || motion.dataset.initialized === 'true') return;
+		motion.dataset.initialized = 'true';
+
+		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+		if (reducedMotion.matches) return;
+
+		const reset = () => {
+			motion.classList.remove('is-playing');
+			still.classList.remove('is-hidden');
+		};
+		let finishTimer: number | undefined;
+		motion.addEventListener('load', () => {
+			if (reducedMotion.matches) return;
+			requestAnimationFrame(() => {
+				still.classList.add('is-hidden');
+				motion.classList.add('is-playing');
+			});
+			finishTimer = window.setTimeout(reset, 4_200);
+		}, { once: true });
+		motion.addEventListener('error', reset, { once: true });
+		reducedMotion.addEventListener('change', (event) => {
+			if (event.matches) {
+				window.clearTimeout(finishTimer);
+				reset();
+			}
+		});
+		motion.src = motion.dataset.src ?? '';
 	}
 
 	initializeHeroReveal();
