@@ -231,8 +231,8 @@ a:focus-visible {
 .hero-wordmark {
 	position: relative;
 	z-index: 1;
-	width: min(85%, 27rem);
-	filter: brightness(0) invert(1);
+	width: min(94%, 36rem);
+	filter: brightness(0) invert(1) drop-shadow(0 0.75rem 1.5rem rgb(240 238 233 / 12%));
 	view-transition-name: king-urban-wordmark;
 }
 
@@ -363,8 +363,15 @@ a:focus-visible {
 	color: #111112;
 }
 
+.contact-copy {
+	display: grid;
+	gap: 0.8rem;
+}
+
 .contact-mark {
-	width: 3.5rem;
+	width: 4.5rem;
+	height: auto;
+	transform-origin: 50% 72%;
 }
 
 .contact-details {
@@ -554,18 +561,53 @@ a:focus-visible {
 	}
 
 	.contact-section {
-		grid-template-columns: minmax(8rem, 0.5fr) minmax(14rem, 0.8fr) minmax(18rem, 1fr);
-		padding: 6rem max(3rem, calc((100vw - 76rem) / 2));
-		align-items: start;
+		padding-inline: max(3rem, calc((100vw - 76rem) / 2));
+	}
+}
+
+@media (min-width: 980px) {
+	.contact-section {
+		grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+		gap: clamp(2rem, 6vw, 6rem);
+		align-items: center;
 	}
 
-	.contact-details {
-		grid-column: 3;
+	.contact-copy {
+		grid-template-columns: clamp(5rem, 7vw, 7rem) minmax(0, 1fr);
+		align-items: center;
+		column-gap: clamp(1rem, 2vw, 1.5rem);
 	}
 
 	.contact-mark {
-		margin-block-start: 0.5rem;
+		grid-column: 1;
+		grid-row: 1;
+		width: 100%;
 	}
+
+	.contact-heading {
+		grid-column: 2;
+		min-width: 0;
+	}
+
+	.contact-section h2 {
+		font-size: clamp(2.5rem, 4vw, 3.7rem);
+		letter-spacing: 0.02em;
+	}
+
+	.contact-details {
+		grid-column: 2;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.contact-mark {
+		animation: crown-sway 5s ease-in-out infinite;
+	}
+}
+
+@keyframes crown-sway {
+	0%, 100% { transform: translateY(0) rotate(-2deg); }
+	50% { transform: translateY(-0.3rem) rotate(2deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
