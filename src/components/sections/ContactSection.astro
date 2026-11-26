@@ -1,0 +1,26 @@
+---
+import { site } from '../../content/site';
+const { contact } = site;
+---
+
+<section id="contacto" aria-labelledby="contact-title">
+	<h2 id="contact-title">{contact.title}</h2>
+	<dl>
+		<div>
+			<dt>{contact.whatsapp.label}</dt>
+			<dd>
+				{contact.whatsapp.href ? (
+					<a href={contact.whatsapp.href} rel="noopener noreferrer">{contact.whatsapp.value}</a>
+				) : contact.whatsapp.value}
+			</dd>
+		</div>
+		<div>
+			<dt>{contact.socials.label}</dt>
+			<dd>{contact.socials.value}</dd>
+		</div>
+		<div>
+			<dt>{contact.location.label}</dt>
+			<dd>{contact.location.value}</dd>
+		</div>
+	</dl>
+</section>

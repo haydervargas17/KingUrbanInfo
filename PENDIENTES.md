@@ -6,15 +6,15 @@
 - [ ] Conectar y publicar en GitHub (falta la URL del repositorio y autenticación disponible en el entorno).
 
 ## Fase 2 — Estructura y contenido
-- [ ] Crear las secciones Inicio, Conócenos, Qué hacemos y Contacto.
-- [ ] Centralizar textos, enlaces y contacto en `src/content/site.ts`, usando `[PENDIENTE]` donde falten datos.
-- [ ] Crear componentes modulares en `src/components`.
+- [x] Crear las secciones Inicio, Conócenos, Qué hacemos y Contacto.
+- [x] Centralizar textos, enlaces y contacto en `src/content/site.ts`, usando `[PENDIENTE]` donde falten datos.
+- [x] Crear componentes modulares en `src/components`.
 - [x] Copiar los SVG de marca recibidos a `public/brand`.
-- [ ] Añadir Montserrat local (400, 600 y 800).
-- [ ] Añadir contacto por `wa.me`, redes y ubicación, manteniendo como `[PENDIENTE]` los datos no proporcionados.
+- [ ] Completar el enlace `wa.me`, las redes y la ubicación cuando el usuario facilite esos datos.
 
 ## Fase 3 — Diseño glass y animaciones
 - [ ] Aplicar diseño móvil primero, urbano y con glassmorphism; usar fondo `#111112`, claro `#F0EEE9`, sin acentos, y alternar bloques oscuros y claros.
+- [ ] Añadir Montserrat local (400, 600 y 800).
 - [ ] Usar Montserrat local (400, 600 y 800), títulos en mayúsculas espaciadas y la frase “Más que sneakers, somos una cultura.”
 - [ ] Ubicar el logo principal en portada, el isotipo de corona en favicon y contacto, y el logotipo horizontal en el pie de página.
 - [ ] Priorizar CSS `animation-timeline` y View Transitions de Astro con contenido visible como fallback; reservar GSAP + ScrollTrigger (npm, sin CDN) solo para la portada.

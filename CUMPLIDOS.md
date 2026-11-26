@@ -6,3 +6,4 @@
 - Fase 1: añadidos scripts de desarrollo y build, dependencias bloqueadas y guía inicial en `README.md`.
 - Guía de marca añadida: paleta, Montserrat local, frase y usos previstos para los tres logos.
 - Recursos de marca recibidos y copiados en `public/brand`: `COLAB.svg`, `FRASE.svg`, `ISOTIPO.svg`, `LOGOTIPO.svg` y `MONOCROMATICO_BLANCO.svg`.
+- Fase 2: creadas las secciones informativas y componentes modulares con contenido centralizado y marcadores `[PENDIENTE]` para datos ausentes.

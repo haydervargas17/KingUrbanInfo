@@ -1,0 +1,14 @@
+---
+import { site } from '../content/site';
+---
+
+<header class="site-header">
+	<a href="#inicio" aria-label={`${site.name}, inicio`}>{site.name}</a>
+	<nav aria-label={site.accessibility.navigationLabel}>
+		<ul>
+			{site.navigation.map((item) => (
+				<li><a href={item.href}>{item.label}</a></li>
+			))}
+		</ul>
+	</nav>
+</header>

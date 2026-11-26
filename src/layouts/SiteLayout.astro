@@ -1,0 +1,50 @@
+---
+import { site } from '../content/site';
+
+interface Props {
+	title?: string;
+}
+
+const { title = site.name } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es-CO">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body>
+		<a class="skip-link" href="#contenido">{site.accessibility.skipLink}</a>
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		color-scheme: dark light;
+	}
+
+	html {
+		scroll-behavior: auto;
+	}
+
+	body {
+		margin: 0;
+		font-family: system-ui, sans-serif;
+	}
+
+	.skip-link {
+		position: absolute;
+		inset-block-start: 0.5rem;
+		inset-inline-start: 0.5rem;
+		z-index: 10;
+		transform: translateY(-200%);
+	}
+
+	.skip-link:focus {
+		transform: translateY(0);
+	}
+</style>

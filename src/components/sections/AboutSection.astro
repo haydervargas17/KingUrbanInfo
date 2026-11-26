@@ -1,0 +1,9 @@
+---
+import { site } from '../../content/site';
+const { about } = site.sections;
+---
+
+<section id="conocenos" aria-labelledby="about-title">
+	<h2 id="about-title">{about.title}</h2>
+	<p>{about.copy}</p>
+</section>
