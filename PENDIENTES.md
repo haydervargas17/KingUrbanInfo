@@ -1,0 +1,25 @@
+# Pendientes
+
+## Fase 1 — Proyecto base y GitHub
+- [ ] Crear el proyecto Astro con TypeScript y salida estática.
+- [ ] Preparar configuración inicial de Git y conexión/publicación en GitHub.
+
+## Fase 2 — Estructura y contenido
+- [ ] Crear las secciones Inicio, Conócenos, Qué hacemos y Contacto.
+- [ ] Centralizar textos, enlaces y contacto en `src/content/site.ts`, usando `[PENDIENTE]` donde falten datos.
+- [ ] Crear componentes modulares en `src/components` y preparar `public/brand` para los logos del usuario.
+- [ ] Añadir contacto por `wa.me`, redes y ubicación, manteniendo como `[PENDIENTE]` los datos no proporcionados.
+
+## Fase 3 — Diseño glass y animaciones
+- [ ] Aplicar diseño móvil primero, oscuro, urbano y con glassmorphism; tomar colores de los logos disponibles.
+- [ ] Añadir animaciones de scroll, transiciones entre imágenes y microinteracciones.
+- [ ] Respetar `prefers-reduced-motion` y mantener contraste suficiente.
+
+## Fase 4 — Seguridad, accesibilidad y rendimiento
+- [ ] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.
+- [ ] Revisar enlaces externos, scripts, manejo de contenido, imágenes locales y ausencia de secretos.
+- [ ] Revisar accesibilidad y rendimiento.
+
+## Fase 5 — Despliegue
+- [ ] Configurar y desplegar los static assets en Cloudflare Workers.
+- [ ] Documentar el resultado y verificar el sitio publicado.
