@@ -1,5 +1,6 @@
 ---
 import { site } from '../../content/site';
+import SocialLinks from '../SocialLinks.astro';
 const { contact } = site;
 ---
 
@@ -20,7 +21,7 @@ const { contact } = site;
 		</div>
 		<div>
 			<dt>{contact.socials.label}</dt>
-			<dd>{contact.socials.value}</dd>
+			<dd><SocialLinks items={contact.socials.links} /></dd>
 		</div>
 		<div>
 			<dt>{contact.location.label}</dt>

@@ -11,8 +11,7 @@ import { site } from '../../content/site';
 	<div class="hero-visual">
 		<img class="hero-wordmark" src={site.brand.heroLogo} alt="" aria-hidden="true" width="520" height="346" fetchpriority="high" data-hero-logo />
 		<figure class="masked-photo">
-			<div class="photo-placeholder" aria-hidden="true"></div>
-			<figcaption>{site.sections.home.photoPlaceholder}</figcaption>
+			<img class="hero-photo" src={site.media.storefront.src} alt={site.media.storefront.alt} width="1600" height="918" fetchpriority="high" />
 		</figure>
 	</div>
 	<div class="hero-marquee" aria-hidden="true">

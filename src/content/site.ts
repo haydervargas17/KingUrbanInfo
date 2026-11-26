@@ -7,6 +7,20 @@ export const site = {
 		phraseMark: '/brand/FRASE.svg',
 		footerLogo: '/brand/LOGOTIPO.svg',
 	},
+	media: {
+		storefront: {
+			src: '/images/local-fachada.webp',
+			alt: 'Entrada del local KING URBAN en Madrid, Cundinamarca',
+		},
+		interior: {
+			src: '/images/local-interior.webp',
+			alt: 'Interior del local KING URBAN',
+		},
+		sneakers: {
+			src: '/images/sneaker-detalle.webp',
+			alt: 'Sneakers exhibidos en el local KING URBAN',
+		},
+	},
 	accessibility: {
 		navigationLabel: 'Navegación principal',
 		skipLink: 'Saltar al contenido',
@@ -22,17 +36,16 @@ export const site = {
 		home: {
 			contactCta: 'Contacto',
 			contactCtaHref: '#contacto',
-			photoPlaceholder: '[PENDIENTE: fotografía local]',
 		},
 		about: {
 			index: '01',
 			title: 'Conócenos',
-			copy: '[PENDIENTE]',
+			copy: 'Somos una marca que ofrece ropa de alta calidad y sneakers para dama y caballero. Buscamos ampliar nuestra presencia en redes sociales.',
 		},
 		services: {
 			index: '02',
 			title: 'Qué hacemos',
-			copy: '[PENDIENTE]',
+			copy: 'Vendemos sneakers de distintas referencias y prendas para dama y caballero: conjuntos, camisetas, buzos y hoodies, chaquetas y gorras.',
 		},
 	},
 	contact: {
@@ -40,17 +53,20 @@ export const site = {
 		title: 'Contacto',
 		whatsapp: {
 			label: 'WhatsApp',
-			value: '[PENDIENTE]',
-			href: null as string | null,
+			value: 'Escríbenos',
+			href: 'https://wa.link/k63x5g' as string | null,
 			fallbackHref: '#contacto',
 		},
 		socials: {
 			label: 'Redes sociales',
-			value: '[PENDIENTE]',
+			links: [
+				{ label: 'TikTok', href: 'https://www.tiktok.com/@king.vrban?_r=1&_t=ZS-9BjVTueQgvi', network: 'tiktok' },
+				{ label: 'Instagram', href: 'https://www.instagram.com/king_vrban?fqnt=NXVoMnU2NXUxNXl4', network: 'instagram' },
+			],
 		},
 		location: {
 			label: 'Ubicación',
-			value: '[PENDIENTE]',
+			value: 'Cra. 21 #5-05, Madrid, Cundinamarca, Colombia',
 		},
 	},
 } as const;

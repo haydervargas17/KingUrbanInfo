@@ -247,18 +247,14 @@ a:focus-visible {
 	backdrop-filter: blur(14px);
 }
 
-.photo-placeholder {
-	min-height: 12rem;
+.hero-photo {
+	display: block;
+	width: 100%;
+	height: 12rem;
 	border-radius: inherit;
-	background: linear-gradient(145deg, #2b2b2d 0%, #19191a 48%, #777674 49%, #343435 100%);
+	object-fit: cover;
+	object-position: center;
 	clip-path: polygon(7% 0, 100% 0, 92% 100%, 0 88%);
-}
-
-.masked-photo figcaption {
-	padding: 0.65rem 0.8rem;
-	font-size: 0.62rem;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
 }
 
 .hero-marquee {
@@ -321,6 +317,21 @@ a:focus-visible {
 	font-size: clamp(1rem, 2vw, 1.2rem);
 }
 
+.section-photo {
+	width: 100%;
+	margin-block-start: 1.5rem;
+	aspect-ratio: 16 / 9;
+	border-radius: 0.8rem;
+	object-fit: cover;
+	object-position: center;
+	clip-path: polygon(2% 0, 100% 0, 98% 100%, 0 94%);
+}
+
+.services-panel .section-photo {
+	aspect-ratio: 4 / 3;
+	object-position: center 58%;
+}
+
 .phrase-mark {
 	width: min(70%, 17rem);
 	margin: 2rem 0 0 auto;
@@ -377,6 +388,39 @@ a:focus-visible {
 .contact-details dd {
 	margin: 0.3rem 0 0;
 	font-size: 1rem;
+}
+
+.social-links {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0.5rem 0 0;
+	padding: 0;
+	gap: 0.6rem;
+	list-style: none;
+}
+
+.social-link {
+	display: inline-flex;
+	min-height: 2.75rem;
+	padding: 0.5rem 0.75rem;
+	align-items: center;
+	gap: 0.5rem;
+	border: 1px solid rgb(17 17 18 / 24%);
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.social-link:hover {
+	transform: translateY(-2px);
+	background: rgb(17 17 18 / 7%);
+}
+
+.social-link svg {
+	width: 1.15rem;
+	height: 1.15rem;
 }
 
 .site-footer {
@@ -492,8 +536,8 @@ a:focus-visible {
 		min-height: 31rem;
 	}
 
-	.photo-placeholder {
-		min-height: 18rem;
+	.hero-photo {
+		height: 18rem;
 	}
 
 	.hero-marquee {

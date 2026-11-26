@@ -3,7 +3,7 @@
 ## Alcance
 - Sitio informativo estático para KING URBAN (Colombia), con Inicio, Conócenos, Qué hacemos y Contacto.
 - No agregar catálogo, precios, carrito, base de datos, inicio de sesión ni formularios.
-- No incluir marcas ajenas, réplicas ni imágenes de productos de terceros.
+- No incluir marcas ajenas, réplicas ni fotos de esos productos, salvo las tres fotografías del local/producto proporcionadas y autorizadas expresamente por el usuario; esa excepción se limita a esos archivos.
 - No inventar información: los datos aún no proporcionados se muestran como `[PENDIENTE]`.
 
 ## Stack y estructura

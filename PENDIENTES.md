@@ -10,7 +10,7 @@
 - [x] Centralizar textos, enlaces y contacto en `src/content/site.ts`, usando `[PENDIENTE]` donde falten datos.
 - [x] Crear componentes modulares en `src/components`.
 - [x] Copiar los SVG de marca recibidos a `public/brand`.
-- [ ] Completar el enlace `wa.me`, las redes y la ubicación cuando el usuario facilite esos datos.
+- [x] Añadir la redirección de WhatsApp, enlaces a TikTok e Instagram y la dirección proporcionada.
 
 ## Fase 3 — Diseño glass y animaciones
 - [x] Aplicar diseño móvil primero, urbano y con glassmorphism; usar fondo `#111112`, claro `#F0EEE9`, sin acentos, y alternar bloques oscuros y claros.
@@ -18,10 +18,10 @@
 - [x] Ubicar el logo blanco en portada, el isotipo de corona en favicon y contacto, y el logotipo horizontal en el pie de página.
 - [x] Priorizar CSS `animation-timeline` y View Transitions de Astro con contenido visible como fallback; reservar GSAP + ScrollTrigger (npm, sin CDN) solo para la portada.
 - [x] Implementar revelado del logo, menú de vidrio, texto gigante en movimiento, tarjetas apiladas y botón de WhatsApp; animar sobre todo `transform` y `opacity`.
-- [x] Preparar el marco con máscara para fotografía; el contenido muestra `[PENDIENTE]` hasta contar con una foto local aprobada.
+- [x] Preparar el marco con máscara y llenarlo con una fotografía local del establecimiento.
 - [x] Usar `backdrop-filter` y `-webkit-backdrop-filter`; excluir refracción SVG, 3D y scroll suavizado.
 - [x] Probar en celular, respetar `prefers-reduced-motion` y mantener contraste suficiente.
-- [ ] Reemplazar el marcador por una fotografía local aprobada, sin marcas ni metadatos de ubicación.
+- [x] Optimizar y añadir las tres fotografías proporcionadas a portada, Conócenos y Qué hacemos, sin metadatos de ubicación.
 
 ## Fase 4 — Seguridad, accesibilidad y rendimiento
 - [x] Configurar cabeceras en `public/_headers`, incluida CSP estricta y `frame-ancestors 'none'`.
