@@ -23,7 +23,7 @@ const { contact } = site;
 		</div>
 		<div>
 			<dt>{contact.socials.label}</dt>
-			<dd><SocialLinks items={contact.socials.links} /></dd>
+			<dd><p class="social-invitation">{contact.socials.invitation}</p><SocialLinks items={contact.socials.links} /></dd>
 		</div>
 	</dl>
 	<a class="visit-card" href={contact.location.directionsHref} target="_blank" rel="noopener noreferrer">

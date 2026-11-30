@@ -1,5 +1,6 @@
 ---
 import { site } from '../../content/site';
+import { Picture } from 'astro:assets';
 const { editorial } = site;
 ---
 
@@ -11,7 +12,7 @@ const { editorial } = site;
 	<div class="mosaic-track" role="region" aria-label={editorial.label} tabindex="0">
 		{editorial.photos.map((photo, index) => (
 			<figure class="mosaic-card">
-				<img class="mosaic-photo" src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" />
+				<Picture class="mosaic-photo" src={photo.src} alt={photo.alt} widths={photo.widths} sizes={index === 0 ? '(max-width: 759px) 82vw, 55vw' : '(max-width: 759px) 82vw, 40vw'} formats={['avif', 'webp']} fallbackFormat="webp" loading="lazy" decoding="async" />
 				<figcaption><span>0{index + 1}</span>{photo.label}</figcaption>
 			</figure>
 		))}

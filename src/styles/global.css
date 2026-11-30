@@ -145,10 +145,10 @@ a:focus-visible {
 .site-nav-list a {
 	display: flex;
 	min-height: 2.75rem;
-	padding: 0 0.5rem;
+	padding: 0 0.6rem;
 	align-items: center;
 	border-radius: 999px;
-	font-size: 0.68rem;
+	font-size: 0.8rem;
 	text-decoration: none;
 	transition: background-color 180ms ease, transform 180ms ease;
 }
@@ -187,7 +187,7 @@ a:focus-visible {
 .content-panel h2,
 .contact-section h2 {
 	margin: 0;
-	font-size: clamp(2.55rem, 11vw, 5.5rem);
+	font-size: clamp(2.35rem, 10.2vw, 5.1rem);
 	font-weight: 800;
 	letter-spacing: 0.055em;
 	line-height: 0.98;
@@ -232,35 +232,16 @@ a:focus-visible {
 .hero-logo-stage {
 	position: relative;
 	z-index: 1;
-	width: min(94%, 36rem);
+	width: min(90%, 34rem);
 	view-transition-name: king-urban-wordmark;
-}
-
-.hero-wordmark,
-.hero-logo-motion {
-	display: block;
-	width: 100%;
-	height: auto;
-	transition: opacity 180ms ease;
+	animation: logo-rise 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
 .hero-wordmark {
-	position: relative;
+	display: block;
+	width: 100%;
+	height: auto;
 	filter: brightness(0) invert(1) drop-shadow(0 0.75rem 1.5rem rgb(240 238 233 / 12%));
-}
-
-.hero-wordmark.is-hidden,
-.hero-logo-motion {
-	opacity: 0;
-}
-
-.hero-logo-motion {
-	position: absolute;
-	inset: 0;
-}
-
-.hero-logo-motion.is-playing {
-	opacity: 1;
 }
 
 .masked-photo {
@@ -315,6 +296,8 @@ a:focus-visible {
 .story-stack {
 	position: relative;
 	padding: 3.5rem 1.25rem 4rem;
+	content-visibility: auto;
+	contain-intrinsic-size: auto 58rem;
 }
 
 .editorial-mosaic {
@@ -322,6 +305,8 @@ a:focus-visible {
 	overflow: hidden;
 	background: #f0eee9;
 	color: #111112;
+	content-visibility: auto;
+	contain-intrinsic-size: auto 50rem;
 }
 
 .editorial-heading {
@@ -412,6 +397,11 @@ a:focus-visible {
 	border-radius: 1.2rem;
 }
 
+.social-invitation {
+	margin: 0 0 0.65rem;
+	font-size: 0.92rem;
+}
+
 .about-panel {
 	z-index: 1;
 	background: #f0eee9;
@@ -431,6 +421,7 @@ a:focus-visible {
 }
 
 .section-photo {
+	display: block;
 	width: 100%;
 	margin-block-start: 1.5rem;
 	aspect-ratio: 16 / 9;
@@ -474,6 +465,8 @@ a:focus-visible {
 	gap: 2rem;
 	background: #f0eee9;
 	color: #111112;
+	content-visibility: auto;
+	contain-intrinsic-size: auto 38rem;
 }
 
 .contact-copy {
@@ -612,6 +605,8 @@ a:focus-visible {
 	align-content: center;
 	gap: 0.8rem;
 	text-align: center;
+	content-visibility: auto;
+	contain-intrinsic-size: auto 24rem;
 }
 
 .footer-wordmark {
@@ -741,7 +736,7 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 	}
 
 	.hero-logo-stage {
-		width: min(112%, 44rem);
+		width: min(100%, 40rem);
 	}
 
 	.hero-photo {
@@ -759,10 +754,12 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 
 	.story-stack {
 		padding: 6rem 3rem 7rem;
+		contain-intrinsic-size: auto 82rem;
 	}
 
 	.editorial-mosaic {
 		padding: 6rem 3rem;
+		contain-intrinsic-size: auto 62rem;
 	}
 
 	.editorial-heading {
@@ -793,6 +790,11 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 
 	.contact-section {
 		padding-inline: max(3rem, calc((100vw - 76rem) / 2));
+		contain-intrinsic-size: auto 38rem;
+	}
+
+	.site-footer {
+		contain-intrinsic-size: auto 24rem;
 	}
 }
 
@@ -850,6 +852,11 @@ html.scroll-reveal-fallback .reveal-on-scroll.is-visible {
 @keyframes crown-sway {
 	0%, 100% { transform: translateY(0) rotate(-2deg); }
 	50% { transform: translateY(-0.3rem) rotate(2deg); }
+}
+
+@keyframes logo-rise {
+	from { transform: translateY(0.65rem) scale(0.985); }
+	to { transform: translateY(0) scale(1); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -38,3 +38,18 @@
 - [x] Configurar Wrangler para publicar `dist/` como static assets en Cloudflare Workers.
 - [x] Desplegar `king-urban-info` en `workers.dev` y verificar HTTPS, imágenes y cabeceras de seguridad.
 - [x] Documentar el comando de despliegue y la URL pública.
+
+## Optimización solicitada — 30 de noviembre de 2026
+- [x] Identificar el elemento LCP móvil antes de realizar cambios.
+- [x] Procesar fotografías con `astro:assets`, formatos AVIF/WebP, `srcset`, `sizes` y carga diferida fuera de portada.
+- [x] Mantener la imagen LCP sin `lazy`, con prioridad alta y visible desde la primera pintura.
+- [x] Revisar los SVG de marca por mapas de bits incrustados y tamaño.
+- [x] Quitar bloqueo de renderizado innecesario y conservar `font-display: swap` en fuentes locales.
+- [x] Reducir JavaScript transferido sin perder funciones visibles.
+- [x] Asegurar áreas táctiles mínimas de 44 px y mejorar la legibilidad del menú.
+- [x] Reducir ligeramente el titular y el logo de portada para mostrar más fotografía.
+- [x] Añadir descripción, canonical, Open Graph con imagen absoluta 1200×630 y `twitter:card`.
+- [x] Cambiar la franja a «Sneakers · Ropa · Dama y caballero».
+- [x] Añadir el texto «Síguenos y conoce nuestra cultura» en redes.
+- [x] Evitar repetir la foto de sneakers.
+- [x] Verificar HSTS, CSP y COOP en producción y en `public/_headers`.

@@ -1,5 +1,6 @@
 ---
 import { site } from '../../content/site';
+import { Picture } from 'astro:assets';
 const { about } = site.sections;
 ---
 
@@ -7,6 +8,6 @@ const { about } = site.sections;
 	<p class="section-index">{about.index}</p>
 	<h2 id="about-title">{about.title}</h2>
 	<p class="placeholder-copy">{about.copy}</p>
-	<img class="section-photo" src={site.media.interior.src} alt={site.media.interior.alt} width="1600" height="900" loading="lazy" />
+	<Picture class="section-photo" src={site.media.interior.src} alt={site.media.interior.alt} widths={[320, 480, 640, 960, 1280, 1600]} sizes="(max-width: 48rem) calc(100vw - 5rem), min(60vw, 54rem)" formats={['avif', 'webp']} fallbackFormat="webp" loading="lazy" decoding="async" />
 	<img class="phrase-mark" src={site.brand.phraseMark} alt="" aria-hidden="true" width="280" height="226" loading="lazy" />
 </section>

@@ -1,24 +1,34 @@
+import storefrontImage from '../assets/images/local-fachada.webp';
+import interiorImage from '../assets/images/local-interior.webp';
+import sneakerImage from '../assets/images/sneaker-detalle.webp';
+
 export const site = {
 	name: 'KING URBAN',
+	seo: {
+		siteUrl: 'https://king-urban-info.king-urban-web.workers.dev',
+		description: 'KING URBAN en Madrid, Cundinamarca: sneakers y ropa para dama y caballero. M\u00e1s que sneakers, somos una cultura.',
+		ogImage: '/images/og-kingurban.jpg',
+		ogImageAlt: 'Logo KING URBAN y fotograf\u00eda del local en Madrid, Cundinamarca',
+	},
+	marquee: 'Sneakers \u00b7 Ropa \u00b7 Dama y caballero',
 	phrase: 'Más que sneakers, somos una cultura.',
 	brand: {
 		heroLogo: '/brand/MONOCROMATICO_BLANCO.svg',
-		heroLogoMotion: '/brand/logo-reveal-transparent.webp',
 		isotype: '/brand/ISOTIPO.svg',
 		phraseMark: '/brand/FRASE.svg',
 		footerLogo: '/brand/LOGOTIPO.svg',
 	},
 	media: {
 		storefront: {
-			src: '/images/local-fachada.webp',
+			src: storefrontImage,
 			alt: 'Entrada del local KING URBAN en Madrid, Cundinamarca',
 		},
 		interior: {
-			src: '/images/local-interior.webp',
+			src: interiorImage,
 			alt: 'Interior del local KING URBAN',
 		},
 		sneakers: {
-			src: '/images/sneaker-detalle.webp',
+			src: sneakerImage,
 			alt: 'Sneakers exhibidos en el local KING URBAN',
 		},
 	},
@@ -26,9 +36,9 @@ export const site = {
 		label: 'Galería visual de KING URBAN',
 		title: 'Sneakers, ropa y cultura',
 		photos: [
-			{ label: 'Sneakers', src: '/images/sneaker-detalle.webp', alt: 'Sneakers exhibidos en el local KING URBAN', width: 1200, height: 1600 },
-			{ label: 'El local', src: '/images/local-interior.webp', alt: 'Interior del local KING URBAN', width: 1600, height: 900 },
-			{ label: 'KING URBAN', src: '/images/local-fachada.webp', alt: 'Entrada del local KING URBAN en Madrid, Cundinamarca', width: 1600, height: 918 },
+			{ label: 'Sneakers', src: sneakerImage, alt: 'Sneakers exhibidos en el local KING URBAN', widths: [320, 480, 640, 960, 1200] },
+			{ label: 'El local', src: interiorImage, alt: 'Interior del local KING URBAN', widths: [320, 480, 640, 960, 1280, 1600] },
+			{ label: 'KING URBAN', src: storefrontImage, alt: 'Entrada del local KING URBAN en Madrid, Cundinamarca', widths: [320, 480, 640, 960, 1280, 1600] },
 		],
 	},
 	accessibility: {
@@ -69,6 +79,7 @@ export const site = {
 		},
 		socials: {
 			label: 'Redes sociales',
+			invitation: 'S\u00edguenos y conoce nuestra cultura',
 			links: [
 				{ label: 'TikTok', href: 'https://www.tiktok.com/@king.vrban?_r=1&_t=ZS-9BjVTueQgvi', network: 'tiktok' },
 				{ label: 'Instagram', href: 'https://www.instagram.com/king_vrban?fqnt=NXVoMnU2NXUxNXl4', network: 'instagram' },
